@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Micro Learning Modules by ConconBooks</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #1a2a6c 0%, #b21f1f 50%, #fdbb2d 100%);
+            color: white;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 1200px;
+            width: 100%;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding: 30px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 20px;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+        }
+        
+        .logo-container {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 15px;
+        }
+        
+        .logo {
+            width: 60px;
+            height: 60px;
+            background: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 15px;
+            font-weight: bold;
+            color: #1a2a6c;
+            font-size: 24px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+        
+        h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 3.2rem;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+            background: linear-gradient(to right, #fdbb2d, #ffffff);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+        
+        .subtitle {
+            font-size: 1.2rem;
+            font-weight: 300;
+            margin-bottom: 20px;
+            background: rgba(0, 0, 0, 0.2);
+            padding: 10px 20px;
+            border-radius: 10px;
+            display: inline-block;
+        }
+        
+        .narrative {
+            max-width: 800px;
+            margin: 0 auto 30px;
+            padding: 20px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 15px;
+            text-align: justify;
+            line-height: 1.8;
+        }
+        
+        .narrative p {
+            margin-bottom: 1.5em;
+            text-indent: 2em;
+            text-align: justify;
+        }
+        
+        .infographic {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+        
+        .module-card {
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 20px;
+            padding: 30px;
+            text-align: center;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+        }
+        
+        .module-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+        }
+        
+        .module-icon {
+            width: 80px;
+            height: 80px;
+            background: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+            font-size: 30px;
+            color: #1a2a6c;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+        
+        .module-title {
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+            font-weight: 600;
+        }
+        
+        .module-description {
+            font-size: 0.9rem;
+            margin-bottom: 20px;
+            line-height: 1.5;
+            opacity: 0.9;
+            text-align: justify;
+        }
+        
+        .btn {
+            display: inline-block;
+            padding: 12px 30px;
+            background: white;
+            color: #1a2a6c;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+        
+        .btn:hover {
+            background: #fdbb2d;
+            color: #1a2a6c;
+            transform: scale(1.05);
+        }
+        
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            padding: 20px;
+            font-size: 0.9rem;
+            opacity: 0.8;
+            border-top: 1px solid rgba(255, 255, 255, 0.2);
+            width: 100%;
+        }
+        
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2.5rem;
+            }
+            
+            .subtitle {
+                font-size: 1rem;
+            }
+            
+            .infographic {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo-container">
+                <div class="logo">CB</div>
+                <h1>Micro Learning Modules by ConconBooks</h1>
+            </div>
+            <div class="subtitle">This is a sample prototype of the Seminar Training Module prepared for Xfor Inc.</div>
+            
+            <div class="narrative">
+                <p>In this transformative AI era, our Micro Learning Modules deliver essential knowledge through concise, impactful lessons. We focus on twenty critical competencies everyone needs to thrive alongside intelligent systems.</p>
+                
+                <p>From digital literacy to ethical reasoning, these modules prepare you for the future workplace. Master AI collaboration, data interpretation, and adaptive problem-solving through our carefully crafted curriculum designed for rapid skill acquisition.</p>
+            </div>
+        </header>
+        
+        <div class="infographic">
+            <div class="module-card">
+                <div class="module-icon">📚</div>
+                <h3 class="module-title">Micro Learning Curriculum</h3>
+                <p class="module-description">Twenty essential competencies for the AI era including digital literacy, data fluency, algorithmic thinking, cybersecurity basics, ethical reasoning, collaboration with AI systems, creative problem-solving, emotional intelligence, adaptability, continuous learning, digital citizenship, privacy management, bias recognition, automation awareness, computational thinking, human-AI interaction, future forecasting, innovation mindset, cognitive flexibility, and technological optimism.</p>
+                <a href="https://concordioquisaot-cell.github.io/Micro-Learning-3/" class="btn" target="_blank">Explore Curriculum</a>
+            </div>
+            
+            <div class="module-card">
+                <div class="module-icon">⚡</div>
+                <h3 class="module-title">Power Craft 101</h3>
+                <p class="module-description">Master the fundamentals of leveraging AI tools to enhance productivity and creativity. This sample module demonstrates our approach to practical skill-building in the digital age. Learn to harness technology effectively while maintaining human-centric values in your work.</p>
+                <a href="https://concordioquisaot-cell.github.io/Micro-Learning-A/" class="btn" target="_blank">Explore Power Craft</a>
+            </div>
+            
+            <div class="module-card">
+                <div class="module-icon">🧠</div>
+                <h3 class="module-title">Critical Thinking in the Age of AI</h3>
+                <p class="module-description">Develop essential reasoning skills to navigate the complex information landscape shaped by artificial intelligence. Learn to evaluate AI-generated content, recognize algorithmic biases, and maintain independent judgment while leveraging technological tools effectively.</p>
+                <a href="https://concordioquisaot-cell.github.io/Micro-Learning-C/" class="btn" target="_blank">Explore Critical Thinking</a>
+            </div>
+        </div>
+        
+        <footer>
+            Copyright ConconBooks 2025. All Rights Reserved.
+        </footer>
+    </div>
+</body>
+</html>
